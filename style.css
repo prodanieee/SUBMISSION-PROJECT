@@ -1,0 +1,164 @@
+:root {
+  --ink: #17233c;
+  --muted: #68758d;
+  --navy: #101b33;
+  --blue: #3569e8;
+  --wash: #f1f5fc;
+  --line: #dfe6f1;
+}
+
+button:focus {
+  outline: none;
+  box-shadow: none;
+}s
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(145deg, #edf3fc 0%, #f8faff 55%, #eef1fa 100%);
+  color: var(--ink);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.hero {
+  background: var(--navy);
+  color: #fff;
+  box-shadow: 0 18px 40px #15264a24;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 4.5vw, 3.4rem);
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  margin: 0 0 0.75rem;
+}
+
+.hero-note {
+  color: #c6d3ec;
+}
+
+.eyebrow {
+  color: #7995d5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.profile-panel,
+.details-panel,
+.link-panel {
+  height: 100%;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 12px 30px #1b31500b;
+}
+
+.profile-panel {
+  background: var(--navy);
+  color: #fff;
+}
+
+.photo-frame {
+  height: clamp(260px, 34vw, 390px);
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #dfe8f5;
+  cursor: pointer;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+
+.photo-frame:hover img {
+  transform: scale(1.025);
+}
+
+.photo-hint {
+  color: #b9c8e5;
+  font-size: 0.82rem;
+}
+
+.btn-primary {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.details-panel {
+  padding: 2rem;
+}
+
+.details-panel h2,
+.link-panel h2 {
+  font-size: 1.55rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.5rem;
+}
+
+.details-list {
+  margin: 0;
+}
+
+.details-list div {
+  padding: 0.72rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.details-list dt {
+  font-size: 0.77rem;
+  color: var(--muted);
+  font-weight: 650;
+}
+
+.details-list dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.details-list a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.details-list a:hover,
+.site-link:hover {
+  text-decoration: underline;
+}
+
+.link-panel {
+  padding: 1.6rem 1.8rem;
+}
+
+.link-panel h2 {
+  margin-bottom: 1rem;
+}
+
+.site-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0.55rem 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  color: #214cba;
+  font-weight: 650;
+  text-decoration: none;
+  background: var(--wash);
+}
+
+.footer {
+  background: #e3eaf6;
+  color: #53627d;
+  font-size: 0.9rem;
+}
